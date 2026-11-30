@@ -1,0 +1,10 @@
+# Build output
+/dist/
+/keepassxc-proxy-go
+/keepassxc-proxy-go.exe
+
+# Local KeePassXC data
+association.json
+.association-*
+*.kdbx
+*.keyx
