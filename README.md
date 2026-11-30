@@ -9,7 +9,7 @@ CLI и Go-библиотека для чтения секретов из отк�
 | Платформа | Команда | Результат |
 | --- | --- | --- |
 | Linux | `sh ./build.sh` | `dist/keepassxc-proxy-go` |
-| Windows | `build.bat` | `distkeepassxc-proxy-go.exe` |
+| Windows | `build.bat` | `dist/keepassxc-proxy-go.exe` |
 
 Скрипты создают каталог `dist`, явно задают целевую ОС и собирают CLI без CGO. Для другой архитектуры задайте `GOARCH` перед сборкой. Повторная сборка для той же ОС записывает результат по тому же пути.
 
